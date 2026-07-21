@@ -1,0 +1,53 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Patrika — Site Configuration
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Site identity ─────────────────────────────────────────────────────────────
+- id: config
+  title: Will Johnston
+  description: Personal portfolio and digital garden.
+  url: https://wphjohnston.github.io
+  locale: en
+
+  author:
+    name: Will Johnston
+    bio: Writer, developer, and curious observer of ordinary things.
+    url: https://github.com/wphjohnston
+
+  navigation:
+    - title: Articles
+      url: /posts
+    - title: Notes
+      url: /notes
+    - title: Archive
+      url: /archive
+    - title: About
+      url: /about
+
+  footerLinks:
+    - title: Now
+      url: /now
+    - title: Colophon
+      url: /colophon
+    - title: RSS
+      url: /rss.xml
+
+  social:
+    - title: GitHub
+      url: https://github.com/wphjohnston
+      icon: github
+    - title: RSS
+      url: /rss.xml
+      icon: rss
+
+  heroText: Notes, observations, and the occasional long read.
+
+  footerCredits: ""
+
+  postsPerPage: 8
+  recentPosts: 4
+  showLogo: false
+
+  browse:
+    years: true
+    indexes: []
