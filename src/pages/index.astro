@@ -27,8 +27,12 @@ const feedPosts = featuredEntry
   ? recentPosts.filter((p) => p.id !== featuredEntry.id)
   : [];
 
-const coverImage = getCoverImage(featuredEntry?.data.cover);
-const dateLabel = formatDate(featuredEntry?.data.published);
+const coverImage = featuredEntry
+  ? getCoverImage(featuredEntry.data.cover)
+  : undefined;
+const dateLabel = featuredEntry
+  ? formatDate(featuredEntry.data.published)
+  : undefined;
 
 const schema = {
   "@context": "https://schema.org",
