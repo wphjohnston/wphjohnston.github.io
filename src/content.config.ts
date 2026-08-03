@@ -93,6 +93,7 @@ const siteConfig = defineCollection({
       icon:  z.enum(['github', 'mastodon', 'twitter', 'rss', 'email']).optional(),
     })).optional(),
     heroText:       z.string().optional(),
+    tagline:        z.string().optional(),
     notebookQuote:  z.string().optional(),
     footerCredits:  z.string().optional(),
     postsPerPage:   z.number().optional(),

@@ -8,16 +8,16 @@ This is what I'm doing now. Updated roughly when things change.
 
 ## Work
 
-Writing, mostly. Trying to notice things before they become obvious enough that everyone else has already written about them.
+Building and shipping. Focusing on problems where clarity and execution actually move the needle.
 
 ## Reading
 
-Slowly working through a book on attention and craft, a chapter at a time. Also rereading old notes to see which ones still hold up.
+Working through material on product, strategy, and how decisions get made under pressure — looking for what holds up in practice.
 
 ## Making
 
-Patrika, this notebook. Trying to find a rhythm of writing that feels more like keeping notes and less like publishing.
+This site, and whatever else is in flight. Prefer work that ships over work that stays theoretical.
 
 ## Elsewhere
 
-Wherever there's a good margin to write in.
+Wherever there's a real problem to solve.
