@@ -8,7 +8,7 @@ This is my personal site — a field notebook for essays, short notes, and thing
 
 ## Who
 
-I'm Will Johnston. I write about technology, craft, and the habit of paying closer attention to the work in front of me.
+I'm William Johnston. I write about technology, craft, and the habit of paying closer attention to the work in front of me.
 
 ## This garden
 
