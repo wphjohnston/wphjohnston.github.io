@@ -2,7 +2,7 @@ import type { UserConfig } from './types'
 
 export const defaultConfig: UserConfig = {
   title:       'Patrika',
-  description: 'A field notebook, kept in the open',
+  description: 'Writing on impact, finding what\'s true, and making things happen',
   url:         'https://example.com',
   locale:      'en',
 
@@ -25,8 +25,8 @@ export const defaultConfig: UserConfig = {
 
   social: [],
 
-  heroText:     'A field notebook, kept in the open',
-  tagline:      'attention · craft · slowness',
+  heroText:     'On impact, getting to the truth of things, and making change in the real world',
+  tagline:      'impact · truth · action',
   postsPerPage: 10,
   recentPosts:  5,
   showLogo:     false,

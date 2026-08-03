@@ -4,7 +4,7 @@ title: Colophon
 
 ## Built with
 
-[Patrika](https://github.com/thelocalhoststudio/patrika) — a field notebook template built on Astro 7 and Tailwind CSS v4. Content lives in Obsidian and is published from there.
+[Patrika](https://github.com/thelocalhoststudio/patrika) — a personal publishing theme built on Astro 7 and Tailwind CSS v4. Content lives in Obsidian and is published from there.
 
 ## Typography
 

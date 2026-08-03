@@ -5,13 +5,13 @@
 # ── Site identity ─────────────────────────────────────────────────────────────
 - id: config
   title: William Johnston
-  description: Personal portfolio and digital garden.
+  description: Writing on impact, finding what's true, and making things happen.
   url: https://wphjohnston.github.io
   locale: en
 
   author:
     name: William Johnston
-    bio: Writer, developer, and curious observer of ordinary things.
+    bio: Builder focused on impact, getting to the truth of things, and shipping in the real world.
     url: https://github.com/wphjohnston
 
   navigation:
@@ -40,7 +40,8 @@
       url: /rss.xml
       icon: rss
 
-  heroText: Notes, observations, and the occasional long read.
+  heroText: On impact, getting to the truth of things, and making change in the real world.
+  tagline: impact · truth · action
 
   footerCredits: ""
 

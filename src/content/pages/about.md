@@ -4,15 +4,15 @@ updated: 2026-07-21
 lang: en
 ---
 
-This is my personal site — a field notebook for essays, short notes, and things I'm learning along the way.
+This is my personal site — essays and notes on technology, product, and getting things done.
 
 ## Who
 
-I'm William Johnston. I write about technology, craft, and the habit of paying closer attention to the work in front of me.
+I'm William Johnston. I care about impact: getting to the truth of things, and making change happen in the real world.
 
-## This garden
+## Writing
 
-Notes are short and provisional. Articles are slower and more considered. The distinction matters less than the habit of writing things down carefully.
+Notes are short and practical. Articles go deeper when the problem deserves it. Both exist to clarify thinking and move work forward.
 
 ## Contact
 

@@ -1,12 +1,12 @@
 # wphjohnston.github.io
 
-Personal portfolio and digital garden built with the [Patrika](https://astro.build/themes/details/patrika/) Astro theme.
+Personal site built with the [Patrika](https://astro.build/themes/details/patrika/) Astro theme.
 
 Live site: https://wphjohnston.github.io
 
 ## Features
 
-- Notebook-inspired editorial design with essays and short notes
+- Essays and short notes on impact, truth-seeking, and getting things done
 - Obsidian-flavored markdown (wikilinks, highlights, asides)
 - Pagefind search, RSS feed, and sitemap
 - Tailwind CSS v4 typography system
