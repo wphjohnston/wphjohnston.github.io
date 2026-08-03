@@ -4,13 +4,13 @@
 
 # ── Site identity ─────────────────────────────────────────────────────────────
 - id: config
-  title: Will Johnston
+  title: William Johnston
   description: Personal portfolio and digital garden.
   url: https://wphjohnston.github.io
   locale: en
 
   author:
-    name: Will Johnston
+    name: William Johnston
     bio: Writer, developer, and curious observer of ordinary things.
     url: https://github.com/wphjohnston
 
